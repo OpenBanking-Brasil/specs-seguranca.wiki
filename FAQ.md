@@ -1,17 +1,3 @@
-.# Prefácio
-
-A Estrutura Inicial do Open Banking Brasil é responsável por criar padrões e especificações necessárias para garantir que os requisitos e obrigações da Regulações do Open Banking Brasil como originalmente publicadas pelo Banco Central do Brasil. É possível que parte dos elementos deste documento estejam sujeitos a direitos autorais.  A Estrutura Inicial do Open Banking Brasil não deve ser responsável por identificar nenhuma parte ou totalidade destes direitos autorais.
-
-.# Objetivo
-
-Responder as principais questões realizadas por desenvolvedores e responsáveis por realizar a implementação dos sistemas parte do ecossistema do Open Banking Brasil em instituições participantes ou não.
-
-.# Convenções Notacionais
-
-As palavras-chave "deve", "não deve", "recomenda", "não recomenda", "pode" e "pode" neste documento devem ser interpretadas conforme descrito na [Diretiva ISO Parte 2] [ISODIR2]. Essas palavras-chave não são usadas como termos de dicionário, de forma que qualquer ocorrência delas deve ser interpretada como palavras-chave e não devem ser interpretadas com seus significados em linguagem natural.
-
-{mainmatter}
-
 # Escopo
 
 Responder a principais questões técnicas e normativas a respeito de controles de segurança da informação aplicáveis ao Open Banking Brasil.
