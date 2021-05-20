@@ -106,6 +106,10 @@ De acordo com a MEDIDA PROVISÓRIA No 2.200-2, DE 24 DE AGOSTO DE 2001 (http://w
 
 Para o Open Banking Brasil, a utilização de PKI Privada para emissão de certificados de autenticação (cliente) e assinatura é permitido apenas quando provisionado pela entidade atuando como transmissora de dados, e quando a entidade receptora de dados não participa do Ecossistema do Open Banking Brasil de maneira a não possuir cadastro no Serviço de Diretório do Open Banking Brasil e o **certificado deve possuir as mesmas características de chaves criptográficas e atributos conforme especificado pelo Open Banking Brasil.**
 
+## Does Open Banking Brasil Directory supports private_key_jwt and tls_client_auth?
+API Access to the Open Banking Directory is via client_credentials grant. By default tls_client_auth is configured. If you wish to use private_key_jwt we can support this. Please raise a ticket to the Open Banking Service Desk requesting this change and include the software statement id.
+
+
 # Reconhecimento
 
 Agradecemos a todos que estabeleceram as bases para o compartilhamento seguro e seguro de dados por meio da formação do Grupo de Trabalho FAPI da OpenID Foundation, o GT-Segurança do Open Banking Brasil e aos pioneiros que ficarão em seus ombros.
