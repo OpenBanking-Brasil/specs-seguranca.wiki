@@ -109,6 +109,12 @@ Para o Open Banking Brasil, a utilização de PKI Privada para emissão de certi
 ## Does Open Banking Brasil Directory supports private_key_jwt and tls_client_auth?
 API Access to the Open Banking Directory is via client_credentials grant. By default tls_client_auth is configured. If you wish to use private_key_jwt we can support this. Please raise a ticket to the Open Banking Service Desk requesting this change and include the software statement id.
 
+## What certificate profiles will be needed for Open Banking Brasil?
+The ICI, in conjunction with the Brasil GT Security has created two new certificate profiles for Open Banking Brasil. The specifications can be found here: [Certificate Standards](https://openbanking-brasil.github.io/specs-seguranca/open-banking-brasil-certificate-standards-1_ID1.html)
+
+## Which Brasil Certificate Authorities are creating the Certificate necessary for Open Banking Brasil
+
+* TODO
 
 # Reconhecimento
 
